@@ -1,0 +1,5 @@
+﻿*.bak
+*.ldf
+*.mdf
+*.log
+.DS_Store
